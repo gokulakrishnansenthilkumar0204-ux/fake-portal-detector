@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+test_cert.py
+temp_check.png
+*.log
